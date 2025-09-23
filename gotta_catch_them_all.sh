@@ -1,5 +1,5 @@
 #! /bin/bash
 
-grep -c -i -e "$1*"
+grep -ci " $1"
 
 
