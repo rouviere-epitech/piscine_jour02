@@ -1,0 +1,11 @@
+operateurs bash :
+
+   &&         commande 1 && command2           si la premiere marche la seconde fonctionne aussi
+   
+   |          ls | grep ".txt"
+   
+   ||                                          si la premiere fail 
+
+   <          commande 1 > fichier 
+   
+   >
