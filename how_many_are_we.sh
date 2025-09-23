@@ -1,3 +1,3 @@
 #! /bin/bash
 
-grep -c -e -i ";$1"
+grep -c -i -e ";$1"
