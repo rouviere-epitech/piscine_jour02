@@ -1,3 +1,4 @@
 #! /bin/bash
 
-find -type f -printf %i
+find -type f | grep -c  "" 
+
